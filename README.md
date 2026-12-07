@@ -65,7 +65,7 @@ to disagree about.
 ## Building and testing
 
 ```bash
-dotnet test B44.Unity.slnx
+dotnet test --solution B44.Unity.slnx
 ```
 
 No Unity installation is required, and **nothing that command runs proves the
